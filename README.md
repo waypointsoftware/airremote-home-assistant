@@ -5,8 +5,8 @@
 Control compatible chicken doors and boat lifts through your AirRemote gateway,
 and use their cloud status in Home Assistant dashboards and automations.
 
-[AirRemote website](https://airremote.io/home-assistant) Â·
-[API reference](https://airremote.io/docs/home-assistant-api) Â·
+[AirRemote website](https://airremote.io/home-assistant) |
+[API reference](https://airremote.io/docs/home-assistant-api) |
 [Report an issue](https://github.com/waypointsoftware/airremote-home-assistant/issues)
 
 [![Validation](https://github.com/waypointsoftware/airremote-home-assistant/actions/workflows/validate.yaml/badge.svg)](https://github.com/waypointsoftware/airremote-home-assistant/actions/workflows/validate.yaml)
@@ -26,7 +26,7 @@ and use their cloud status in Home Assistant dashboards and automations.
 
 Until this integration is accepted into the public catalog, use the button above,
 or add `https://github.com/waypointsoftware/airremote-home-assistant` as a custom
-repository in **Settings â†’ Marketplace**, category **Integration**. Install
+repository in **Settings > Marketplace**, category **Integration**. Install
 **AirRemote**, then restart Home Assistant when prompted.
 
 For manual installation, copy `custom_components/airremote` from a release into
@@ -39,7 +39,7 @@ For manual installation, copy `custom_components/airremote` from a release into
    integrations**, name a token, select only the devices you want, and choose an
    expiration. Enable control only if you want Home Assistant to operate them.
 2. Copy the token when it is displayed. It is shown only once.
-3. In Home Assistant, open **Settings â†’ Devices & services â†’ Add integration**,
+3. In Home Assistant, open **Settings > Devices & services > Add integration**,
    search for **AirRemote**, and enter the token.
 4. Assign the imported devices to an area.
 

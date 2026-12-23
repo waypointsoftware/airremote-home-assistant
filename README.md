@@ -77,7 +77,7 @@ the server's limits change.
 
 ## Supported devices and limitations
 
-- **RUN-CHICKEN doors - all models, including T50 and T80:** Open/Close buttons,
+- **RUN-CHICKEN doors - all models, including T50, T80, and Giant Edition:** Open/Close buttons,
   gateway connection, and last command state through your AirRemote gateway.
   Physical testing so far used a T80. Close was verified through Home Assistant;
   Open was verified through the

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.5 - 2026-12-23
+
+- Make the AirRemote gateway hardware requirement explicit.
+- Link to gateway purchasing and boat lift pre-order availability on airremote.io.
+- Documentation only; device controls and token scope are unchanged.
+
 ## 0.1.4 - 2026-12-23
 
 - Correct README text encoding in the Marketplace listing.

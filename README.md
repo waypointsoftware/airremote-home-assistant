@@ -14,8 +14,11 @@ and use their cloud status in Home Assistant dashboards and automations.
 ## Requirements
 
 - Home Assistant 2026.12 or later. Tested with Home Assistant Container 2026.12.3.
-- An AirRemote account, a provisioned gateway, and a compatible device already
-  working in the AirRemote app.
+- An **AirRemote gateway** for your compatible device. Purchase the chicken door
+  gateway from the [AirRemote website](https://airremote.io/pricing). For boat lift
+  gateway availability, see [boat lift pre-orders](https://airremote.io/boat-lift-preorder).
+- An AirRemote account, with your gateway provisioned and a compatible device
+  already working in the AirRemote app.
 - Internet access from both Home Assistant and the gateway. This is cloud polling,
   not a direct Bluetooth connection from Home Assistant.
 

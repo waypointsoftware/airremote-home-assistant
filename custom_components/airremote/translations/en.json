@@ -1,0 +1,37 @@
+{
+  "title": "AirRemote",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect AirRemote",
+        "description": "Create a selected-device integration token in AirRemote Settings. Read-only tokens add status and connectivity; control tokens also add permitted actions and duration controls. Internet access is required.",
+        "data": {
+          "token": "AirRemote integration token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Replace AirRemote token",
+        "description": "Enter a new integration token from AirRemote Settings.",
+        "data": {
+          "token": "AirRemote integration token"
+        }
+      },
+      "reconfigure": {
+        "title": "Replace AirRemote token",
+        "description": "Enter a token with the devices and control permission you want to use.",
+        "data": {
+          "token": "AirRemote integration token"
+        }
+      }
+    },
+    "error": {
+      "invalid_auth": "The token is invalid, revoked, or expired.",
+      "cannot_connect": "Unable to reach AirRemote. Try again shortly."
+    },
+    "abort": {
+      "already_configured": "This token is already configured.",
+      "reauth_successful": "AirRemote authentication updated.",
+      "reconfigure_successful": "AirRemote configuration updated."
+    }
+  }
+}

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.6 - 2026-12-23
+
+- List all RUN-CHICKEN door models, explicitly including T50 and T80.
+- Keep the T80 physical-test note separate from the supported-model list.
+- Documentation only; device controls and token scope are unchanged.
+
 ## 0.1.5 - 2026-12-23
 
 - Make the AirRemote gateway hardware requirement explicit.

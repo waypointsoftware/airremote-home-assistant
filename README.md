@@ -77,8 +77,10 @@ the server's limits change.
 
 ## Supported devices and limitations
 
-- **RUN-CHICKEN T80:** Open/Close buttons, gateway connection, last command state.
-  Close was verified through Home Assistant; Open was verified through the
+- **RUN-CHICKEN doors - all models, including T50 and T80:** Open/Close buttons,
+  gateway connection, and last command state through your AirRemote gateway.
+  Physical testing so far used a T80. Close was verified through Home Assistant;
+  Open was verified through the
   AirRemote app. The initial Home Assistant Open expired in the queue; the T80 queue now allows 120 seconds and tracks results for up to
   164 seconds. The updated queued-command case still needs a supervised field retest.
 - **GEM / Hi-Tide boat lifts:** API-defined actions and bounded duration arguments

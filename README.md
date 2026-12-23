@@ -5,8 +5,8 @@
 Control compatible chicken doors and boat lifts through your AirRemote gateway,
 and use their cloud status in Home Assistant dashboards and automations.
 
-[AirRemote website](https://airremote.io/home-assistant) ·
-[API reference](https://airremote.io/docs/home-assistant-api) ·
+[AirRemote website](https://airremote.io/home-assistant) Â·
+[API reference](https://airremote.io/docs/home-assistant-api) Â·
 [Report an issue](https://github.com/waypointsoftware/airremote-home-assistant/issues)
 
 [![Validation](https://github.com/waypointsoftware/airremote-home-assistant/actions/workflows/validate.yaml/badge.svg)](https://github.com/waypointsoftware/airremote-home-assistant/actions/workflows/validate.yaml)
@@ -26,7 +26,7 @@ and use their cloud status in Home Assistant dashboards and automations.
 
 Until this integration is accepted into the public catalog, use the button above,
 or add `https://github.com/waypointsoftware/airremote-home-assistant` as a custom
-repository in **Settings → Marketplace**, category **Integration**. Install
+repository in **Settings â†’ Marketplace**, category **Integration**. Install
 **AirRemote**, then restart Home Assistant when prompted.
 
 For manual installation, copy `custom_components/airremote` from a release into
@@ -39,7 +39,7 @@ For manual installation, copy `custom_components/airremote` from a release into
    integrations**, name a token, select only the devices you want, and choose an
    expiration. Enable control only if you want Home Assistant to operate them.
 2. Copy the token when it is displayed. It is shown only once.
-3. In Home Assistant, open **Settings → Devices & services → Add integration**,
+3. In Home Assistant, open **Settings â†’ Devices & services â†’ Add integration**,
    search for **AirRemote**, and enter the token.
 4. Assign the imported devices to an area.
 
@@ -75,8 +75,8 @@ the server's limits change.
 ## Supported devices and limitations
 
 - **RUN-CHICKEN T80:** Open/Close buttons, gateway connection, last command state.
-  Physical Close and Open have been exercised on a real device. An early queued
-  Open expired; the T80 queue now allows 120 seconds and tracks results for up to
+  Close was verified through Home Assistant; Open was verified through the
+  AirRemote app. The initial Home Assistant Open expired in the queue; the T80 queue now allows 120 seconds and tracks results for up to
   164 seconds. The updated queued-command case still needs a supervised field retest.
 - **GEM / Hi-Tide boat lifts:** API-defined actions and bounded duration arguments
   are supported by the client. They have **not been physically tested through this
